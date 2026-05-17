@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent & Ride | Premium Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar glassmorphism">
+        <div class="logo">Rent & <span>Ride</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#fleet">Our Fleet</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="btn btn-outline" id="loginBtn">Login</button>
+            <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Experience the Drive of Your Dreams</h1>
+            <p class="hero-subtitle">Premium car rental service at your fingertips. Choose from our wide selection of luxury and standard vehicles.</p>
+            <div class="search-box glassmorphism">
+                <div class="input-group">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <input type="text" placeholder="Pick-up Location">
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <input type="date">
+                </div>
+                <button class="btn btn-primary search-btn" id="searchBtn">Find a Vehicle</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="fleet" class="fleet-section">
+        <h2 class="section-title">Explore Our <span>Fleet</span></h2>
+        <p class="section-subtitle">Discover the perfect car for your next adventure</p>
+        
+        <div class="loader" id="loader"></div>
+        <div class="vehicle-grid" id="vehicleGrid">
+            <!-- Vehicles will be dynamically injected here -->
+        </div>
+    </section>
+
+    <footer class="glassmorphism-footer">
+        <p>&copy; 2026 Rent & Ride. All rights reserved.</p>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal glassmorphism" id="authModal">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h2 id="modalTitle">Welcome Back</h2>
+            <form class="modal-form" id="authForm">
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mt-3" id="submitModalBtn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast glassmorphism" id="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMsg">Success!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
